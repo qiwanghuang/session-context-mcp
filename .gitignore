@@ -1,0 +1,35 @@
+# 构建产物与依赖缓存
+/session-context-mcp/bin/
+/session-context-mcp/.cache/
+__pycache__/
+*.py[cod]
+*.test
+*.out
+coverage/
+
+# 本机环境与凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+go.work
+go.work.sum
+
+# 运行数据、真实会话和日志不入库
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.jsonl
+*.jsonl.zst
+*.log
+/data/
+/sessions/
+
+# 系统与编辑器临时文件
+.DS_Store
+.idea/
+*.swp
+*.swo
+*~
