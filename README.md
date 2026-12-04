@@ -1,6 +1,8 @@
 # 跨 Agent 会话 MCP
 
-独立的本机 MCP 服务，用于搜索和读取 Codex、ZCode 的历史会话，让当前 Agent 获取其他会话的上下文。直接只读本地记录，可由 Magpie 启动。
+基于 [Magpie](https://github.com/yetone/magpie) 的会话 MCP 思路扩展开发的独立本机服务，用于搜索和读取 Codex、ZCode 的历史会话，让当前 Agent 获取其他会话的上下文。直接只读本地记录，通过 Magpie 管理和接入。
+
+本项目在 Magpie 会话检索思路上补全 ZCode 正文读取，并提供按真实用户轮次读取、内容过滤、项目合并和长内容续读。检索与读取逻辑独立实现，无需修改 Magpie 程序或源码；Magpie 负责服务配置、启动以及可选的 HTTP 转发。
 
 - `search_sessions`：按 Agent、项目、会话名称组合搜索，返回名称和 session_id，默认包含归档。
 - `read_session`：默认读取最近 10 个真实用户轮次，环境变量可配置，调用参数可临时覆盖为 1～100。

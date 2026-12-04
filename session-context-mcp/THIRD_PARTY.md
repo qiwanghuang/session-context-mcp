@@ -1,6 +1,8 @@
 # 依赖与上游参考
 
-本项目独立编写，不导入或复制 Magpie 的 gateway 或 internal 包。参考了 Magpie 会话检索的接口思路，所有数据读取、过滤、游标与 MCP 入口均为本项目实现。
+本项目基于 [Magpie](https://github.com/yetone/magpie) 的会话 MCP 思路扩展开发，并通过 Magpie 管理、启动和接入。基于其会话检索接口思路，补全 ZCode 正文读取，增加真实用户轮次、内容过滤、项目合并和长内容续读。
+
+代码独立编写，不导入或复制 Magpie 的 gateway 或 internal 包；所有数据读取、过滤、游标与 MCP 入口均为本项目实现。
 
 - 参考项目：[yetone/magpie](https://github.com/yetone/magpie)，核验版本提交 `8bb18dec0512b9710c6d3a0a570aee245d4e1f9c`，MIT 许可。
 - [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) v1.9.0，MIT 许可，用于标准 MCP 协议。

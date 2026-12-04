@@ -1,6 +1,8 @@
 # 跨 Agent 会话 MCP
 
-独立的本机 stdio MCP，支持搜索和读取 Codex、ZCode 的历史会话。直接只读本地记录，无需修改 Magpie，也不依赖 Magpie 内置 MCP 对 ZCode 正文的支持。
+基于 [Magpie](https://github.com/yetone/magpie) 的会话 MCP 思路扩展开发的独立本机 stdio MCP，支持搜索和读取 Codex、ZCode 的历史会话。通过 Magpie 管理和接入，补全 ZCode 正文读取，并提供真实用户轮次、内容过滤、项目合并和长内容续读。
+
+数据读取、过滤与续读逻辑由本项目独立实现，直接只读本地记录，无需修改 Magpie 程序或源码。Magpie 负责配置和启动，并可通过自身网关提供 HTTP 转发；上游参考与许可见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 
 ## 构建和使用
 
